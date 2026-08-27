@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">গার্ডিয়ানলক</string>
+    <string name="app_tagline">উন্নত অ্যান্টি-থেফট ও ডিভাইস সুরক্ষা</string>
+    <string name="device_admin_description">চুরি বা অননুমোদিত অ্যাক্সেস শনাক্ত হলে স্বয়ংক্রিয় স্ক্রিন লকের জন্য গার্ডিয়ানলক ডিভাইস অ্যাডমিন অনুমতি প্রয়োজন।</string>
+</resources>

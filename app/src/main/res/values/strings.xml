@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GuardianLock</string>
+    <string name="app_tagline">Production-Grade Anti-Theft Security</string>
+    <string name="device_admin_description">GuardianLock requires device admin to lock the screen automatically when theft or unauthorized intrusion attacks occur.</string>
+</resources>

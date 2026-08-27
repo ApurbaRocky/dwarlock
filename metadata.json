@@ -1,0 +1,6 @@
+{
+  "name": "GuardianLock",
+  "description": "Production-Grade Anti-Theft Security System with Biometric Verification, Intruder Evidence Capture, Movement Detection, Siren Alarm, and Remote Protection Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
